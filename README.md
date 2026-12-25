@@ -29,6 +29,15 @@ Speak, and your Mac types it for you, in any app. [About MacVoice](https://www.w
 - **Requirements:** macOS 14 or later on Apple silicon.
 - **Price:** a [one-time license](https://www.winterzxzz.tech/projects/macvoice) with every update included. The app asks for its key.
 
+## MacCleaner
+
+Cleans up your Mac, and shows what goes before it goes. [About MacCleaner](https://www.winterzxzz.tech/projects/maccleaner)
+
+**[All versions](https://github.com/winterzxzz/WinterLabs-Releases/releases?q=maccleaner)**, from 1.1.0 on
+
+- **Requirements:** macOS 14 or later on Apple silicon or Intel.
+- **Price:** a [one-time license](https://www.winterzxzz.tech/projects/maccleaner) with every update included. The app asks for its key.
+
 ## MacTemp
 
 Temperatures and fan control for your Mac. [About MacTemp](https://www.winterzxzz.tech/projects/mactemp)
