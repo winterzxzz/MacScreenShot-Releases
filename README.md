@@ -9,7 +9,7 @@ Screenshots, annotations and screen recordings for your Mac. [About MacScreenSho
 **[Download the latest version](https://github.com/winterzxzz/WinterLabs-Releases/releases/latest)**
 
 - **Requirements:** macOS 14 or later on Apple silicon.
-- **Price:** free for 7 days, then a [one-time license](https://www.winterzxzz.tech/projects/macscreenshot) with every update included.
+- **Price:** a [one-time license](https://www.winterzxzz.tech/projects/macscreenshot) with every update included. The app asks for its key.
 
 ## MacNotch
 
@@ -19,6 +19,25 @@ A Dynamic Island for your Mac. [About MacNotch](https://www.winterzxzz.tech/proj
 
 - **Requirements:** macOS 15 or later on any Mac, with or without a notch.
 - **Price:** a [one-time license](https://www.winterzxzz.tech/projects/macnotch) with every update included. The app asks for its key.
+
+## MacVoice
+
+Speak, and your Mac types it for you, in any app. [About MacVoice](https://www.winterzxzz.tech/projects/macvoice)
+
+**[All versions](https://github.com/winterzxzz/WinterLabs-Releases/releases?q=macvoice)**, from 1.2.0 on
+
+- **Requirements:** macOS 14 or later on Apple silicon.
+- **Price:** a [one-time license](https://www.winterzxzz.tech/projects/macvoice) with every update included. The app asks for its key.
+
+## MacTemp
+
+Temperatures and fan control for your Mac. [About MacTemp](https://www.winterzxzz.tech/projects/mactemp)
+
+**[All versions](https://github.com/winterzxzz/WinterLabs-Releases/releases?q=mactemp)**, from 1.1.0 on
+
+- **Requirements:** macOS 14 or later on Apple silicon. Fan control needs a Mac with fans.
+- **Price:** a [one-time license](https://www.winterzxzz.tech/projects/mactemp) with every update included. The app asks for its key.
+- **Updates:** MacTemp doesn't update itself; install new versions by hand.
 
 ## MacStat
 
