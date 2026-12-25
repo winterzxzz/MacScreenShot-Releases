@@ -1,12 +1,29 @@
-# MacScreenShot
+# Winter Labs downloads
 
-Screenshots, annotations and screen recordings for your Mac, by [Winter Labs](https://www.winterzxzz.tech/projects/macscreenshot).
+The installers of the [Winter Labs](https://www.winterzxzz.tech) apps for Mac. The apps download their own updates from here; use this page to install one by hand.
 
-**[Download the latest version](https://github.com/winterzxzz/MacScreenShot-Releases/releases/latest)**: open the `.dmg` and drag MacScreenShot into Applications. The `.zip` is for the app itself, which uses it to install updates.
+## MacScreenShot
+
+Screenshots, annotations and screen recordings for your Mac. [About MacScreenShot](https://www.winterzxzz.tech/projects/macscreenshot)
+
+**[Download the latest version](https://github.com/winterzxzz/WinterLabs-Releases/releases/latest)**
 
 - **Requirements:** macOS 14 or later on Apple silicon.
 - **Price:** free for 7 days, then a [one-time license](https://www.winterzxzz.tech/projects/macscreenshot) with every update included.
-- **First launch:** the app isn't notarized by Apple, so macOS blocks it the first time. Open it once, then choose **Open Anyway** in System Settings → Privacy & Security.
+
+## MacNotch
+
+A Dynamic Island for your Mac. [About MacNotch](https://www.winterzxzz.tech/projects/macnotch)
+
+**[All versions](https://github.com/winterzxzz/WinterLabs-Releases/releases?q=macnotch)**, from 1.2.0 on
+
+- **Requirements:** macOS 15 or later on any Mac, with or without a notch.
+- **Price:** a [one-time license](https://www.winterzxzz.tech/projects/macnotch) with every update included. The app asks for its key.
+
+## Installing
+
+- Open the `.dmg` and drag the app into Applications. The `.zip` is for the app itself, which uses it to install updates.
+- The apps aren't notarized by Apple, so macOS blocks them the first time. Open the app once, then choose **Open Anyway** in System Settings → Privacy & Security.
 - **Help:** [support@winterzxzz.site](mailto:support@winterzxzz.site)
 
 This repository holds only the installers. The "Source code" files GitHub adds to each release contain just this page.
