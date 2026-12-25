@@ -20,6 +20,16 @@ A Dynamic Island for your Mac. [About MacNotch](https://www.winterzxzz.tech/proj
 - **Requirements:** macOS 15 or later on any Mac, with or without a notch.
 - **Price:** a [one-time license](https://www.winterzxzz.tech/projects/macnotch) with every update included. The app asks for its key.
 
+## MacStat
+
+A menu bar system monitor for your Mac. [About MacStat](https://www.winterzxzz.tech/projects/macstat)
+
+**[All versions](https://github.com/winterzxzz/WinterLabs-Releases/releases?q=macstat)**
+
+- **Requirements:** macOS 14 or later on Apple silicon.
+- **Price:** a [one-time license](https://www.winterzxzz.tech/projects/macstat) with every update included. The app asks for its key.
+- **Updates:** MacStat doesn't update itself; install new versions by hand.
+
 ## Installing
 
 - Open the `.dmg` and drag the app into Applications. The `.zip` is for the app itself, which uses it to install updates.
